@@ -1,6 +1,7 @@
-import { Schema, model, models, Document } from 'mongoose'
+import { Schema, model, models } from 'mongoose'
 
-export interface IOrder extends Document {
+export interface IOrder {
+  _id: string
   createdAt: Date
   stripeId: string
   totalAmount: string
